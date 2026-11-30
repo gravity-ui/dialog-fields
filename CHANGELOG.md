@@ -1,5 +1,12 @@
 # Changelog
 
+## [6.2.1](https://github.com/gravity-ui/dialog-fields/compare/v6.2.0...v6.2.1) (2026-11-30)
+
+
+### Bug Fixes
+
+* **Dialog:** refresh Apply state when form values change ([725bb3c](https://github.com/gravity-ui/dialog-fields/commit/725bb3c8a6c71fa5ae238e6bea850ad8caa00e47)), closes [#102](https://github.com/gravity-ui/dialog-fields/issues/102)
+
 ## [6.2.0](https://github.com/gravity-ui/dialog-fields/compare/v6.1.0...v6.2.0) (2026-10-28)
 
 
