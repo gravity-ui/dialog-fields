@@ -1,5 +1,12 @@
 # Changelog
 
+## [7.1.0](https://github.com/gravity-ui/dialog-fields/compare/v7.0.3...v7.1.0) (2026-12-02)
+
+
+### Features
+
+* configure trusted publishing ([3c5154a](https://github.com/gravity-ui/dialog-fields/commit/3c5154a1138ae9ac80c5aca80d71b4e9804c1bcc))
+
 ## [7.0.3](https://github.com/gravity-ui/dialog-fields/compare/v7.0.2...v7.0.3) (2026-11-27)
 
 
